@@ -1,0 +1,50 @@
+# Python / Backend
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+
+# Databases
+*.sqlite3
+*.db
+backend/medical_rag.db
+backend/chroma_db/
+
+# Uploads
+backend/uploads/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+.next/
+out/
+build/
+.npm
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS Files
+.DS_Store
+Thumbs.db

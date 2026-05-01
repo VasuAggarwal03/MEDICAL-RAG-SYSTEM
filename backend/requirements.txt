@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+psycopg2-binary # for postgres if needed, or sqlite for simplicity
+chromadb
+sentence-transformers
+transformers
+torch
+torchvision
+Pillow
+pydantic
+pydantic-settings
